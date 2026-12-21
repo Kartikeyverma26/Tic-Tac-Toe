@@ -1,43 +1,65 @@
-# 🎮 TIC TAC TOE GAME
+# Tic Tac Toe 
 
-A simple Tic Tac Toe game built using HTML, CSS & JavaScript  
-👤 Human vs 🤖 Computer
+A browser-based Tic Tac Toe game built with **HTML, CSS, and Vanilla JavaScript**. Play against a computer opponent, track your scores, and enjoy a simple interactive gaming experience.
 
-## 🚀 FEATURES
+## ✨ Features
 
-- Human vs Computer mode
-- Score tracking system
-- Win detection (row, column, diagonal)
-- Draw detection
-- Simple AI opponent
-- Restart / Reset option
+- **Human vs Computer:** Play against an AI-controlled opponent.
+- **Score Tracking:** Keep track of game results.
+- **Win Detection:** Automatically detects winning combinations across rows, columns, and diagonals.
+- **Draw Detection:** Identifies when the board is full without a winner.
+- **Computer AI:** The computer selects an available cell for its move.
+- **Game Controls:** Restart the current game or reset the scores.
 
-## 🛠️ TECH STACK
+## 🛠️ Tech Stack
 
-- HTML
-- CSS
-- JavaScript (Vanilla)
+| Technology | Purpose |
+|---|---|
+| HTML5 | Game structure |
+| CSS3 | Styling and layout |
+| JavaScript | Game logic and interactivity |
 
-## 🎮 HOW TO PLAY
+## 🎮 How to Play
 
-1. Open index.html in browser
-2. You play as ❌
-3. Computer plays as ⭕
-4. Click empty box to make move
-5. First to make 3 in a row wins 🏆
-6. Score updates automatically
+1. Open `index.html` in your web browser.
+2. You play as **❌ (X)**.
+3. The computer plays as **⭕ (O)**.
+4. Select an empty cell to make your move.
+5. Get three matching symbols in a row, column, or diagonal to win.
+6. Scores update automatically after each game.
 
-## 🧠 GAME LOGIC
+## 🧠 Game Logic
 
-- Checks win conditions after every move
-- Blocks same cell re-click
-- Computer chooses random empty cell
-- Game ends on win or draw
+- Evaluates winning combinations after every move.
+- Prevents players from selecting occupied cells.
+- Generates computer moves from available cells.
+- Detects winning and draw conditions.
+- Updates the scoreboard based on game results.
 
-## 👨‍💻 AUTHOR
+## 🚀 Getting Started
 
-Made with ❤️ by Kartikey
+### Run Locally
 
-## 📜 LICENSE
+1. Clone the repository:
 
-Free to use for learning & personal projects
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd tic-tac-toe
+   ```
+
+3. Open `index.html` in your browser.
+
+No additional dependencies or installations are required.
+
+## 👨‍💻 Author
+
+**Kartikey Verma**
+
+## 📄 License
+
+This project is available for learning and personal use.
